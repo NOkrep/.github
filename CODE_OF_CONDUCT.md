@@ -1,4 +1,6 @@
-# Davranış kuralları
+# Davranış kuralları · Code of conduct
+
+**Türkçe** · [English](#english)
 
 NOkrep projelerinde herkes saygıyla karşılanır: deneyimi, kökeni, kimliği ya da bir işi nasıl yaptığı (yapay zekâ yardımı dahil) fark etmeksizin.
 
@@ -16,8 +18,26 @@ NOkrep projelerinde herkes saygıyla karşılanır: deneyimi, kökeni, kimliği 
 
 ## Uygulama
 
-Proje yöneticileri bu kurallara uymayan yorumu, kaydı veya katkıyı düzenleyebilir, kaldırabilir; tekrarında kişiyi projeden uzaklaştırabilir. Bir sorunu bildirmek için ilgili deponun Security sekmesindeki özel bildirimi kullanabilirsiniz; bildiren kişinin adı gizli tutulur.
+Proje yöneticileri bu kurallara uymayan yorumu, kaydı veya katkıyı düzenleyebilir, kaldırabilir; tekrarında kişiyi projeden uzaklaştırabilir. Bir sorunu bildirmek için ilgili deponun Security sekmesindeki özel bildirimi kullanabilirsiniz; bildiren kişinin adını paylaşmayız.
 
 ---
 
-*English: be kind and constructive, criticise ideas rather than people, help newcomers. Harassment, insults, sharing others' personal data and spam are not accepted. Maintainers may edit or remove contributions that break these rules.*
+## English
+
+Everyone is welcome in NOkrep projects with respect, whatever their experience, background or identity, and however they do their work (including with AI assistance).
+
+### What we expect
+
+- Be kind and constructive; criticise ideas, not people.
+- Help newcomers patiently.
+- When you make a mistake, own it and fix it.
+
+### What we do not accept
+
+- Insults, belittling, harassment and threats.
+- Sharing someone else's personal information without permission.
+- Deliberately misleading others, repeatedly derailing discussions, spam.
+
+### Enforcement
+
+Maintainers may edit or remove comments, entries or contributions that break these rules, and may remove a person from the project if it happens again. To report a problem you can use the private report on the repository's Security tab; we do not share the reporter's name.
