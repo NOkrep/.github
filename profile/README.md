@@ -42,7 +42,7 @@ The same control bar on every video site: speed, volume (up to 300%), quality, s
 [![License: GPL-3.0-or-later](https://img.shields.io/github/license/NOkrep/FilmDeck)](https://github.com/NOkrep/FilmDeck/blob/main/LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/NOkrep/FilmDeck?include_prereleases)](https://github.com/NOkrep/FilmDeck/releases)
 
-No cookies, local storage or tracking; preferences stay in memory only while the page is open. [Install](https://github.com/NOkrep/FilmDeck#kurulum) (README in Turkish) · [Report a problem](https://github.com/NOkrep/FilmDeck/issues)
+No cookies, local storage or tracking; preferences stay in memory only while the page is open. [Install](https://github.com/NOkrep/FilmDeck#install) · [Report a problem](https://github.com/NOkrep/FilmDeck/issues)
 
 ### How we work
 
